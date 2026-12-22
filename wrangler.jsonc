@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "www",
+  "account_id": "bd70f83a6b7055c22d756101925417af",
+  "compatibility_date": "2026-12-21",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist"
+  }
+}

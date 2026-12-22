@@ -1,0 +1,13 @@
+.preview/
+__pycache__/
+.DS_Store
+
+# Local credentials, tooling caches, and generated download archives
+.wrangler/
+node_modules/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.zip

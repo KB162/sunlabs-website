@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1ebdf">
+  <meta name="description" content="sunlabs is building the bridge from human experience to physical intelligence. Real-world demonstrations, thoughtful datasets, models, evaluation, and robotics.">
+  <title>sunlabs — intelligence, learned from the world.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-serif-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="sun-mark" viewBox="0 0 40 40"><path d="M4 27.5h32M10 27.5a10 10 0 0 1 20 0M20 5v5M7 12l3.5 3.5M33 12l-3.5 3.5M2 22l5 1M38 22l-5 1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs></svg>
+
+  <div class="page-shell" id="top">
+    <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <picture>
+          <source id="motion-source" media="(prefers-reduced-motion: reduce)" srcset="assets/workshop-poster.jpg">
+          <img id="workshop-art" src="assets/workshop-loop.gif" alt="" fetchpriority="high" width="1600" height="900">
+        </picture>
+      </div>
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="sunlabs home"><svg class="brand-sun"><use href="#sun-mark"/></svg><span>sunlabs</span></a>
+        <nav aria-label="Main navigation">
+          <a href="#approach">Our approach</a>
+          <a class="nav-work" href="#work">What we build</a>
+          <button class="nav-contact" data-contact>Say hello <svg><use href="#arrow-up-right"/></svg></button>
+        </nav>
+      </header>
+
+
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="small-rule"></span> PHYSICAL INTELLIGENCE, HUMAN ROOTS</p>
+          <h1 id="hero-title">sunlabs<span class="wordmark-dot">.</span></h1>
+          <p class="hero-statement">Intelligence, learned<br>from the <em>real world.</em></p>
+          <p class="hero-description">From human know-how to thoughtful datasets,<br class="desktop-break"> capable models, and useful robotics.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#approach">Explore the lab <svg><use href="#arrow-right"/></svg></a>
+            <button class="text-link" data-contact>Build with us <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+
+      <div class="hero-footer">
+        <p class="hero-fieldnote"><span class="status-dot"></span> FIELDNOTES NO. 001 <span class="fieldnote-divider">/</span> HUMAN + MACHINE</p>
+        <button id="motion-toggle" class="motion-toggle" aria-pressed="false" aria-label="Pause background animation"><span class="motion-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">Pause motion</span></button>
+      </div>
+      <span class="corner corner-tl" aria-hidden="true"></span><span class="corner corner-tr" aria-hidden="true"></span><span class="corner corner-bl" aria-hidden="true"></span><span class="corner corner-br" aria-hidden="true"></span>
+    </section>
+
+    <section class="approach section-pad" id="approach" aria-labelledby="approach-title">
+      <div class="section-kicker"><span>01 / OUR APPROACH</span><span>OBSERVE. UNDERSTAND. ACT.</span></div>
+      <div class="approach-intro">
+        <h2 id="approach-title">The world has<br>a lot to <em>teach us.</em></h2>
+        <div class="approach-copy"><p>There is an extraordinary kind of intelligence in ordinary work. The turn of a wrist. The feel for a material. Knowing what to do when something doesn’t quite fit.</p><p>We’re building a bridge from that human experience to machines that can learn, adapt, and help. Starting with the work itself—and closing the loop in the real world.</p></div>
+      </div>
+      <ol class="learning-loop" aria-label="The sunlabs learning loop">
+        <li><span class="step-number">01</span><h3>Capture</h3><p>Observe real tasks, in the places they happen.</p><span class="step-link" aria-hidden="true">↗</span></li>
+        <li><span class="step-number">02</span><h3>Curate</h3><p>Give demonstrations structure, context, and care.</p><span class="step-link" aria-hidden="true">↗</span></li>
+        <li><span class="step-number">03</span><h3>Learn</h3><p>Develop models around meaningful capabilities.</p><span class="step-link" aria-hidden="true">↗</span></li>
+        <li><span class="step-number">04</span><h3>Evaluate</h3><p>Measure what works—and understand what doesn’t.</p><span class="step-link" aria-hidden="true">↗</span></li>
+        <li><span class="step-number">05</span><h3>Deploy</h3><p>Bring learning back to the world. Then learn again.</p><span class="step-link" aria-hidden="true">↻</span></li>
+      </ol>
+    </section>
+
+    <section class="work-section section-pad" id="work" aria-labelledby="work-title">
+      <div class="section-kicker"><span>02 / WHAT WE’RE BUILDING</span><svg class="section-sun" aria-hidden="true"><use href="#sun-mark"/></svg></div>
+      <div class="work-layout">
+        <div class="work-heading"><h2 id="work-title">From a human<br>demonstration<br>to a useful<br><em>machine.</em></h2><p>One connected ambition.<br>Grounded in practice.</p><div class="orbit-mark" aria-hidden="true"><svg viewBox="0 0 180 120"><ellipse cx="90" cy="60" rx="72" ry="24" transform="rotate(-30 90 60)"/><ellipse cx="90" cy="60" rx="72" ry="24" transform="rotate(30 90 60)"/><circle cx="90" cy="60" r="6"/><circle cx="30" cy="85" r="3"/><circle cx="150" cy="35" r="3"/></svg></div></div>
+        <div class="capabilities">
+          <article><span class="capability-number">I.</span><div><h3>Data with a sense of place.</h3><p>Real-world collection and careful annotation. Task context, provenance, and quality that stay with the data—from the first recording to a training-ready dataset.</p><ul class="tags" aria-label="Data capabilities"><li>Egocentric capture</li><li>Annotation</li><li>Data quality</li></ul></div></article>
+          <article><span class="capability-number">II.</span><div><h3>Learning with a purpose.</h3><p>Models, evaluations, and benchmarks shaped around the work we want machines to do. Not just a better score—a clearer understanding of capability.</p><ul class="tags" aria-label="Model capabilities"><li>Model training</li><li>Evaluation</li><li>Benchmarking</li></ul></div></article>
+          <article><span class="capability-number">III.</span><div><h3>Intelligence that comes full circle.</h3><p>Robotic deployment as a feedback loop. Bring capabilities into real environments, understand the exceptions, and use what happens next to guide what we learn.</p><ul class="tags" aria-label="Deployment capabilities"><li>Robotics</li><li>Integration</li><li>Feedback loops</li></ul></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow">A CONVERSATION IS A GOOD PLACE TO START</p>
+      <h2 id="contact-title">What could we<br><em>build together?</em></h2>
+      <p>For the people teaching machines.<br>And the people who know the work.</p>
+      <button class="button button-primary" data-contact>Tell us what you’re building <svg><use href="#arrow-up-right"/></svg></button>
+      <div class="contact-note"><span class="small-rule"></span><span>HUMAN KNOW-HOW. MACHINE POSSIBILITY.</span></div>
+    </section>
+
+    </main>
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top" aria-label="sunlabs home"><svg class="brand-sun"><use href="#sun-mark"/></svg><span>sunlabs</span></a>
+      <p>Rooted in the real world.</p>
+      <div><span>© <span id="year">2026</span> sunlabs</span><a href="#top">Back to the light <span aria-hidden="true">↑</span></a></div>
+    </footer>
+  </div>
+
+  <dialog id="contact-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <button class="dialog-close" aria-label="Close inquiry">×</button>
+    <p class="eyebrow">A FIRST CONVERSATION</p>
+    <h2 id="dialog-title">Hello, <em>there.</em></h2>
+    <p id="dialog-description">Tell us about the work, the data, or the machine you have in mind.</p>
+    <form id="inquiry-form" method="dialog">
+      <div class="form-row"><label>Your name<input name="name" autocomplete="name" required maxlength="100" placeholder="Name"></label><label>Email address<input name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@company.com"></label></div>
+      <label>I’m interested in<select name="interest"><option>Data collection & datasets</option><option>Annotation & data quality</option><option>Training, evaluation & benchmarks</option><option>Robotic deployment</option><option>Research or another collaboration</option></select></label>
+      <label>A little about your project<textarea name="message" rows="4" required minlength="10" maxlength="4000" placeholder="What are you working on, and where could we help?"></textarea></label>
+      <div class="form-actions"><button class="button button-primary" type="submit">Copy project brief <svg><use href="#arrow-right"/></svg></button><button id="download-brief" class="text-link" type="button">Download instead ↓</button></div>
+      <p class="form-note">Local preview: this form creates a brief on your device. It does not send or store your details. Message delivery has not been connected.</p>
+      <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+</body>
+</html>
