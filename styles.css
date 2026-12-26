@@ -17,3 +17,18 @@
 @media(max-width:480px){.hero-fieldnote{font-size:7px;padding:6px 7px;max-width:178px}}
 
 @media(max-width:350px){.hero{min-height:835px}.hero-art{height:42%}}
+
+
+/* Field films */
+.films h2{font-family:var(--serif);font-weight:400;font-size:clamp(45px,4.7vw,76px);line-height:1.03;letter-spacing:-1.5px;margin:0}
+.films h2 em{color:#797659}
+.films-intro{display:grid;grid-template-columns:1.05fr .78fr;gap:10%;align-items:start;margin:56px 0 54px}
+.films-copy p{font-size:14px;line-height:1.9;color:#626657;margin:0 0 16px}
+.films-copy .tags{margin-top:18px}
+.films-copy .tags li{color:var(--muted);border-bottom-color:var(--line)}
+.film-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.film-card{margin:0}
+.film-card video{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#1a1a16;border:1px solid var(--line);border-radius:2px}
+.film-card figcaption{font-family:var(--mono);font-size:9px;letter-spacing:1.2px;color:var(--muted);margin-top:12px;text-transform:uppercase}
+@media(max-width:800px){.films-intro{grid-template-columns:1fr;gap:26px;margin:36px 0 38px}.film-grid{grid-template-columns:1fr}.films h2{font-size:60px}}
+@media(max-width:480px){.films h2{font-size:51px}}
