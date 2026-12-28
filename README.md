@@ -25,7 +25,7 @@ Warm ivory, copper and olive; self-hosted Instrument Serif (regular/italic) and 
 
 ## Contact behavior
 
-The contact section and footer list the direct email address `founder.sunlabs@gmail.com` (a `mailto:` link). The contact dialog also validates a brief and lets the visitor copy/download it locally, but it does not send or store submissions — the dialog links to the email address instead. No form backend, analytics, client logos or funding claims have been invented.
+The contact section and footer list the direct email address `founder.sunlabs@gmail.com` (`mailto:` link) and phone number `+91 91139 55012` (`tel:` link). The contact dialog also validates a brief and lets the visitor copy/download it locally, but it does not send or store submissions — the dialog links to the email address instead. No form backend, analytics, client logos or funding claims have been invented.
 
 ## Deployment
 
