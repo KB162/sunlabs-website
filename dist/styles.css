@@ -87,3 +87,11 @@
 .form-note a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
 .form-note a:hover{color:var(--copper)}
 @media(max-width:800px){.contact-direct{margin-top:30px}.site-footer>div{gap:14px 20px;flex-wrap:wrap}}
+
+/* Top contact link that opens the founder email directly */
+.site-header nav>a.nav-contact{padding:11px 17px;gap:20px;border:1px solid #8d82695c;border-radius:2px;background:#f5f0e2b8}
+.site-header nav>a.nav-contact:after{display:none}
+.site-header nav>a.nav-contact:hover{background:#f8f4ea}
+@media(max-width:800px){.site-header nav>a.nav-contact{padding:9px 12px;gap:10px}}
+@media(max-width:480px){.site-header nav>a.nav-contact{padding:8px 10px;gap:8px}.site-header nav>a.nav-contact svg{width:11px;height:11px}}
+@media(max-width:350px){.site-header nav>a.nav-contact{display:inline-flex}}
