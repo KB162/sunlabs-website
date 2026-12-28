@@ -17,6 +17,7 @@ Warm ivory, copper and olive; self-hosted Instrument Serif (regular/italic) and 
 ## Files
 
 - `index.html`: semantic content and contact dialog.
+- `industries.html`: list of industries sunlabs can give labs access to for data collection.
 - `styles.css`: responsive desktop/mobile layout.
 - `app.js`: navigation-adjacent interactions, motion preference, local inquiry brief.
 - `assets/`: animation, poster, local fonts and favicon.

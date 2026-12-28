@@ -63,18 +63,20 @@
   const motion = document.querySelector('#motion-toggle');
   const art = document.querySelector('#workshop-art');
   const source = document.querySelector('#motion-source');
-  const preference = matchMedia('(prefers-reduced-motion: reduce)');
-  let override = false;
-  let playing = !preference.matches;
-  function updateMotion() {
-    const src = playing ? 'assets/workshop-loop.gif' : 'assets/workshop-poster.jpg';
-    source.media = 'all'; source.srcset = src; art.src = src;
-    motion.setAttribute('aria-pressed', String(!playing));
-    motion.setAttribute('aria-label', playing ? 'Pause background animation' : 'Play background animation');
-    motion.querySelector('.motion-icon').textContent = playing ? 'Ⅱ' : '▷';
-    motion.querySelector('.motion-label').textContent = playing ? 'Pause motion' : 'Play motion';
+  if (motion && art && source) {
+    const preference = matchMedia('(prefers-reduced-motion: reduce)');
+    let override = false;
+    let playing = !preference.matches;
+    function updateMotion() {
+      const src = playing ? 'assets/workshop-loop.gif' : 'assets/workshop-poster.jpg';
+      source.media = 'all'; source.srcset = src; art.src = src;
+      motion.setAttribute('aria-pressed', String(!playing));
+      motion.setAttribute('aria-label', playing ? 'Pause background animation' : 'Play background animation');
+      motion.querySelector('.motion-icon').textContent = playing ? 'Ⅱ' : '▷';
+      motion.querySelector('.motion-label').textContent = playing ? 'Pause motion' : 'Play motion';
+    }
+    motion.addEventListener('click', () => { override = true; playing = !playing; updateMotion(); });
+    preference.addEventListener('change', () => { if (!override) { playing = !preference.matches; updateMotion(); } });
+    updateMotion();
   }
-  motion.addEventListener('click', () => { override = true; playing = !playing; updateMotion(); });
-  preference.addEventListener('change', () => { if (!override) { playing = !preference.matches; updateMotion(); } });
-  updateMotion();
 })();
