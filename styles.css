@@ -61,3 +61,19 @@
 @media(max-width:1150px){.industries-hero{padding-left:37px;padding-right:37px}.sectors{padding-left:37px;padding-right:37px}.sector-grid{column-gap:48px}}
 @media(max-width:800px){.industries-hero{padding:44px 25px 40px}.industries-hero h1{font-size:62px;letter-spacing:-1.4px;margin-bottom:28px}.industries-lead{grid-template-columns:1fr;gap:18px}.industries-lead p{font-size:13px}.industries-index{margin-top:32px}.sectors{padding:34px 25px 46px}.sectors h2{font-size:58px;margin:36px 0 30px}.sector-grid{grid-template-columns:1fr}.sector-grid li{grid-template-columns:36px 1fr;padding:22px 0}.sector-grid h3{font-size:28px}.sector-grid p{max-width:550px}}
 @media(max-width:480px){.industries-hero{padding:34px 21px 34px}.industries-hero .eyebrow{font-size:8px;letter-spacing:1px;gap:8px}.industries-hero .small-rule{width:21px}.industries-hero h1{font-size:50px;letter-spacing:-1px}.industries-lead p{font-size:12px}.industries-index{font-size:7px;letter-spacing:.8px;gap:8px}.sectors{padding:28px 21px 38px}.sectors h2{font-size:48px;letter-spacing:-1px}.sector-grid li{grid-template-columns:30px 1fr;gap:6px}.sector-number{font-size:17px}.sector-grid h3{font-size:26px}.sector-grid p{font-size:11px}}
+
+/* Homepage industries section */
+.industries-home{padding-top:82px;padding-bottom:80px;border-bottom:1px solid var(--line)}
+.industries-home h2{font-family:var(--serif);font-weight:400;font-size:clamp(45px,4.7vw,76px);line-height:1.03;letter-spacing:-1.5px;margin:0}
+.industries-home h2 em{color:#797659}
+.industries-home-intro{display:grid;grid-template-columns:1fr .78fr;gap:13%;align-items:start;margin:56px 0 44px}
+.industries-home-copy p{font-size:14px;line-height:1.9;color:#626657;margin:0 0 16px;max-width:460px}
+.industries-home .sector-grid li{border-top:1px solid var(--line)}
+.industries-home .sector-number{color:var(--copper)}
+.industries-home .sector-grid h3{color:var(--ink)}
+.industries-home .sector-grid p{color:var(--muted)}
+.industries-home-foot{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:38px}
+.industries-home-foot .text-link{color:var(--ink);border-bottom-color:var(--line)}
+.industries-home-foot .text-link:hover{border-bottom-color:currentColor}
+@media(max-width:800px){.industries-home{padding-top:58px;padding-bottom:57px}.industries-home-intro{grid-template-columns:1fr;gap:26px;margin:38px 0 34px}.industries-home h2{font-size:60px}}
+@media(max-width:480px){.industries-home h2{font-size:51px}.industries-home-copy p{font-size:13px}}
